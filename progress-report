@@ -18,8 +18,12 @@
 - Đang lựa chọn hình ảnh và các địa điểm du lịch Kiên Giang.
 
 ### Giai đoạn 3: Xây dựng website
-- Chưa triển khai.
-- Dự kiến sử dụng HTML, CSS và JavaScript.
+- Đã xây dựng màn hình Welcome giới thiệu website.
+- Thiết kế nút chuyển từ màn hình Welcome sang giao diện chính.
+- Xây dựng banner trang chủ với hình ảnh du lịch Kiên Giang.
+- Điều chỉnh bố cục, màu sắc và hiệu ứng banner.
+- Bổ sung font chữ nhằm nâng cao tính thẩm mỹ của giao diện.
+- Đang tiếp tục hoàn thiện giao diện trang chủ.
 
 ## 3. Trạng thái hiện tại
 Đang trong giai đoạn chuẩn bị cấu trúc dự án và thiết kế nội dung website.
